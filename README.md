@@ -56,10 +56,6 @@ A production-ready POS and Shop Management System built with React, Tailwind CSS
 - Lucide React (Icons)
 - React Router DOM
 
-## Source Code
-
-View the source code on GitHub: [**devmarketer-mahedi/corporate-website**](https://github.com/devmarketer-mahedi/corporate-website)
-
 ## 🔗 Connect With Us
 
 - **Portfolio**: [devmarketer-mahedi.github.io/portfolio](https://devmarketer-mahedi.github.io/portfolio/)
